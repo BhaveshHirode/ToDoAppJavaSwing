@@ -1,7 +1,7 @@
 
 #   To-Do App Using Java Swing 
 
-A stylish Java Swing To-Do desktop app featuring task addition/deletion, timestamps, keyboard shortcuts, and a clean, polished UI.
+A simple Java Swing To-Do desktop app featuring task addition/deletion, timestamps, keyboard shortcuts, and a clean, polished UI.
 
 ---
 
@@ -47,7 +47,7 @@ ToDoAppJavaSwing/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/BhaveshHirode/ToDoAPP---JavaSwing.git
+  https://github.com/BhaveshHirode/ToDoAppJavaSwing.git
 Open the project in IntelliJ IDEA.
 Ensure your Java SDK (17+) is properly set up.
 Locate and open ToDoApp.java in the src folder.
