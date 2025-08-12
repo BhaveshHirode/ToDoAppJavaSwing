@@ -73,6 +73,6 @@ This project is licensed under the MIT License—see the LICENSE file for detail
 ##  Author
 Bhavesh S. Hirode
 MCA Student | Java Full Stack Developer | UI/UX Enthusiast
-📧 bhaveshhirode7038@gmail.com  
+📧 bhaveshhirode7038@gmail.com 
 🔗 LinkedIn - https://www.linkedin.com/in/bhaveshhirode7038/
-🔗 GitHub - https://github.com/BhaveshHirode
+🔗 GitHub - https://github.com/BhaveshHirode  
